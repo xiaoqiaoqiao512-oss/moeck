@@ -1,0 +1,19 @@
+{
+  "mode": "id",
+  "summary": {
+    "total": 1,
+    "rendered": 1,
+    "missing_image": 0,
+    "missing_html": 0,
+    "invalid_json": 0,
+    "failed_write": 0
+  },
+  "items": [
+    {
+      "image": "2026324 (16).png",
+      "gt_elements": 1,
+      "pred_elements": 1,
+      "source": "train.jsonl & train.jsonl"
+    }
+  ]
+}
